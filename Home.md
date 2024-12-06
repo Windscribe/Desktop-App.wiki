@@ -1,1 +1,1 @@
-Welcome to the Desktop-App wiki!
+Welcome to the Windscribe Desktop-App wiki! Please use the nav bar on the right.
