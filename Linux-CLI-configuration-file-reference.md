@@ -51,10 +51,10 @@ ProxyMode | None | None, HTTP | If set to `HTTP`, enables LAN proxy functionalit
 ProxyPassword | | | Your proxy password, if any |
 ProxyPort | 0 | 0 - 65535 | Your LAN proxy port. |
 ProxyUsername | | | Your LAN proxy username, if any. |
-ShareProxyGatewayEnabled | false | true, false | | Not currently supported.
-ShareProxyGatewayMode | HTTP | HTTP, SOCKS | | Not currently supported.
-ShareProxyGatewayPort | 0 | 0 - 65535 | | Not currently supported.
-ShareProxyGatewayWhileConnected | false | true, false | | Not currently supported.
+ShareProxyGatewayEnabled | false | true, false | If `true`, enables a proxy server to share your connection. |
+ShareProxyGatewayMode | HTTP | HTTP, SOCKS | Sets the mode for the proxy. | You must set ShareProxyGatewayEnabled=true for this to take effect.
+ShareProxyGatewayPort | 0 | 0 - 65535 | Port for the proxy to start on. | A value of 0 means 'let Windscribe choose'.  You must set ShareProxyGatewayEnabled=true for this to take effect.
+ShareProxyGatewayWhileConnected | false | true, false | If `true`, the proxy is only enabled when VPN is connected, to ensure that all proxied traffic goes out via VPN. | You must set ShareProxyGatewayEnabled=true for this to take effect.
 SplitDNS | false | true, false | If true, allows you to use a different DNS server for some domains. Specify the domains in SplitDNSHostnames. |
 SplitDNSHostnames | | (domains) | See above. | You must set ConnectDNSMode=Manual and SplitDNS=true for this to take effect.
 SplitTunnelingApps | | (comma-separated list of paths) | Executables to split-tunnel. | You must have SplitTunnelingEnabled=true for this to take effect. 
