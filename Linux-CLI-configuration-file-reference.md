@@ -1,5 +1,7 @@
 This page describes the configuration file for the Linux CLI builds.  The configuration file is located at `~/.config/Windscribe/windscribe_cli.conf`.
 
+Please note that all values are case-sensitive and must match exactly, otherwise they will be unrecognized and revert to the default.
+
 ## General
 
 This section contains settings relating to the general operation of the client.
