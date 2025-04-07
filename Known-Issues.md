@@ -9,3 +9,9 @@ If this happens, find out the actual binary that is running when the application
 ## Linux CLI not autoconnecting or disconnecting after user logs out of system
 
 For security reasons, the pure CLI windscribe service runs as an user service.  This means, by default, if the user is not logged in, the windscribe service will also not start, and thus will not connect to VPN even if autoconnect is enabled.  If you want to start user services at boot and have them continue to run after the user logs out, you can enable user linger with `loginctl enable-linger` (or `loginctl enable-linger <user>`, as root).  Autoconnect also did not work correctly in this scenario before version 2.13.3, so makes sure you have a version later than this one.
+
+## There's an unrecognized DNS server when looking at browserleaks.com/dns
+
+If you have the "Unlock Streaming" feature enabled in your Windscribe account, we do some magic on the backend to make streaming work.  As a part of this, we may resolve addresses that you connect to, which leads sites like browserleaks.com/ipleak.net etc to detect it as a DNS server, even if you configured a custom one.
+
+This is not a DNS leak as it occurred at the VPN server, and is expected behaviour when you enable the feature.  If you really don't like it, you can disable "Unlock Streaming" from your account.
