@@ -15,3 +15,7 @@ For security reasons, the pure CLI windscribe service runs as an user service.  
 If you have the "Unlock Streaming" feature enabled in your Windscribe account, we do some magic on the backend to make streaming work.  As a part of this, we may resolve addresses that you connect to, which leads sites like browserleaks.com/ipleak.net etc to detect it as a DNS server, even if you configured a custom one.
 
 This is not a DNS leak as it occurred at the VPN server, and is expected behaviour when you enable the feature.  If you really don't like it, you can disable "Unlock Streaming" from your account.
+
+## macOS Monterey/Ventura split tunneling and TCP-based VPN protocols
+
+Due to an OS bug, when the split tunneling extension is started, macOS may interrupt existing TCP connections on the system.  This causes TCP-based VPN protocols to break (TCP, Stealth).  To work around this, disable split tunneling or use another protocol.  This was fixed in macOS Sonoma (14.x).
