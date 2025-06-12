@@ -34,9 +34,9 @@ AllowLANTraffic | false | true, false | If `true`, allows traffic to RFC 1918 ne
 Autoconnect | false | true, false | If `true`, connects automatically when on a Secured network. |
 AutosecureNetworks | true | true, false | If `true`, when joining a new network, it is marked Secured by default. |
 CircumventCensorship | false | true, false | If `true`, attempts to bypass restrictions on hostile networks. |
-ConnectedDNSMode | Auto | Auto, Manual | If 'Auto', use ROBERT for DNS after connecting VPN. If Manual, configure below. |
-ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is manual, this DNS server is used when connected to VPN. | You must set ConnectDNSMode=Manual for this to take effect.
-ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectDNSMode=Manual and SplitDNS=true for this to take effect.
+ConnectedDNSMode | Auto | Auto, Custom | If 'Auto', use ROBERT for DNS after connecting VPN. If Custom, configure below. |
+ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is custom, this DNS server is used when connected to VPN. | You must set ConnectDNSMode=Custom for this to take effect.
+ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectDNSMode=Custom and SplitDNS=true for this to take effect.
 ConnectionMode | Auto | Auto, Manual | If `Manual`, specify which protocol/port to use with ManualConnectionProtocol and ManualConnectionPort. |
 FirewallMode | Auto | Auto, Manual, Always On | If `Auto`, enabled when specified by FirewallWhen.  If `Manual`, you must turn it on and off yourself. |
 FirewallWhen | Before Connection | Before Connection, After Connection | Specifies when to turn the firewall on. |
@@ -58,7 +58,7 @@ ShareProxyGatewayMode | HTTP | HTTP, SOCKS | Sets the mode for the proxy. | You 
 ShareProxyGatewayPort | 0 | 0 - 65535 | Port for the proxy to start on. | A value of 0 means 'let Windscribe choose'.  You must set ShareProxyGatewayEnabled=true for this to take effect.
 ShareProxyGatewayWhileConnected | false | true, false | If `true`, the proxy is only enabled when VPN is connected, to ensure that all proxied traffic goes out via VPN. | You must set ShareProxyGatewayEnabled=true for this to take effect.
 SplitDNS | false | true, false | If true, allows you to use a different DNS server for some domains. Specify the domains in SplitDNSHostnames. |
-SplitDNSHostnames | | (domains) | See above. | You must set ConnectDNSMode=Manual and SplitDNS=true for this to take effect.
+SplitDNSHostnames | | (comma-separated list of domains) | See above. | You must set ConnectDNSMode=Custom and SplitDNS=true for this to take effect.
 SplitTunnelingApps | | (comma-separated list of paths) | Executables to split-tunnel. | You must have SplitTunnelingEnabled=true for this to take effect. 
 SplitTunnelingEnabled | false | true, false | Enables split-tunneling.  Specify apps or IPs/domains with SplitTunnelingApps and SplitTunnelingRoutes |
 SplitTunnelingMode | Exclude | Exclude, Include | If exclusive, everything will be in the tunnel except apps/routes you specify.  If inclusive, everything will be outside the tunnel except apps/routes you specify. |
