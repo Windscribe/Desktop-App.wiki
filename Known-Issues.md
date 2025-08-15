@@ -21,4 +21,4 @@ This is not a DNS leak as it occurred at the VPN server, and is expected behavio
 Due to an OS bug, when the split tunneling extension is started, macOS may interrupt existing TCP connections on the system.  This causes TCP-based VPN protocols to break (TCP, Stealth).  To work around this, disable split tunneling or use another protocol.  This was fixed in macOS Sonoma (14.x).
 
 ## HTTP/3 not working
-The 'unlock streaming' feature of your Windscribe account will prevent HTTP/3 from working while the VPN is connected.  This feature is enabled by default, so please turn it off in your account setting on the website if you require HTTP/3 to work while connected.
+The 'unlock streaming' feature of your Windscribe account will prevent HTTP/3 from working while the VPN is connected.  This feature is enabled by default, so please turn it off in your account settings on the website if you require HTTP/3 to work while connected.
