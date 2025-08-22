@@ -22,3 +22,9 @@ Due to an OS bug, when the split tunneling extension is started, macOS may inter
 
 ## HTTP/3 not working
 The 'unlock streaming' feature of your Windscribe account will prevent HTTP/3 from working while the VPN is connected.  This feature is enabled by default, so please turn it off in your account settings on the website if you require HTTP/3 to work while connected.
+
+## Firewall conflicts
+
+The Windscribe firewall uses OS-provided frameworks (WFP on Windows, PF on macOS, nftables on Linux) to block undesirable traffic and prevent leaks.  If you have other programs with administrative privileges which may override Windscribe's rules, you may cause leaks to occur.  For example, installing docker on Linux will enable rules which allow container traffic to bypass the firewall.
+
+Some applications will aggressively reinstate its rules if modified, and we don't want to get into a loop where we are trying to assert our rules while another app asserts theirs.  As such, before reporting a leak, please ensure that you have disabled any applications in your environment which may touch the firewall.
