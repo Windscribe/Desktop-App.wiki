@@ -9,7 +9,7 @@ Valid as of app version 2.16.2.  This parameter disables pings, for users who ar
 `ws-no-pings`
 
 ### Log Pings
-This parameter instructs the ping subsystem to log it works.
+This parameter instructs the ping subsystem to log the ping results.
 
 `ws-log-pings`
 
