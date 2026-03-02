@@ -34,20 +34,20 @@ AllowLANTraffic | false | true, false | If `true`, allows traffic to RFC 1918 ne
 Autoconnect | false | true, false | If `true`, connects automatically when on a Secured network. |
 AutosecureNetworks | true | true, false | If `true`, when joining a new network, it is marked Secured by default. |
 CircumventCensorship | false | true, false | If `true`, attempts to bypass restrictions on hostile networks. |
-AmneziawgPreset | | Name of AmneziaWG preset to use | View an available list of presets (configurations) with the `amneziawg` command-line flag | You must set CircumventCensorship=true for this to take effect.
+AmneziawgPreset | | Name of AmneziaWG preset to use | View an available list of presets (configurations) with the `amneziawg` command-line flag | You must set CircumventCensorship=true for this to take effect. |
 ConnectedDNSMode | Auto | Auto, Custom | If 'Auto', use ROBERT for DNS after connecting VPN. If Custom, configure below. |
-ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is custom, this DNS server is used when connected to VPN. | You must set ConnectedDNSMode=Custom for this to take effect.
-ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect.
+ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is custom, this DNS server is used when connected to VPN. | You must set ConnectedDNSMode=Custom for this to take effect. |
+ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect. |
 ConnectionMode | Auto | Auto, Manual | If `Manual`, specify which protocol/port to use with ManualConnectionProtocol and ManualConnectionPort. |
 FirewallMode | Auto | Auto, Manual, Always On | If `Auto`, enabled when specified by FirewallWhen.  If `Manual`, you must turn it on and off yourself. |
 FirewallWhen | Before Connection | Before Connection, After Connection | Specifies when to turn the firewall on. |
-MACAddressSpoofingAddress | | aabbccddeeff or AA:BB:CC:DD:EE:FF | The MAC address to spoof to.  You must set MACAddressSpoofingEnabled=true and MACAddressSpoofingInterface to the desired interface. | You must set MACAddressSpoofingEnabled for this to take effect.  This will be overridden if MACAddressSpoofingAutoRotate is true.
-MACAddressSpoofingAutoRotate | false | true, false | If `true`, changes the MAC address every time you connect to a network. | You must set MACAddressSpoofingEnabled for this to take effect.
+MACAddressSpoofingAddress | | aabbccddeeff or AA:BB:CC:DD:EE:FF | The MAC address to spoof to.  You must set MACAddressSpoofingEnabled=true and MACAddressSpoofingInterface to the desired interface. | You must set MACAddressSpoofingEnabled for this to take effect.  This will be overridden if MACAddressSpoofingAutoRotate is true. |
+MACAddressSpoofingAutoRotate | false | true, false | If `true`, changes the MAC address every time you connect to a network. | You must set MACAddressSpoofingEnabled for this to take effect. |
 MACAddressSpoofingEnabled | false | true, false | If `true`, spoofs the MAC address specified on MACAddressSpoofingInterface |
-MACAddressSpoofingInterface | No Interface | No Interface, <interface name> | The network interface name on which to spoof. | You must set MACAddressSpoofingEnabled for this to take effect.
-ManualConnectionPort | 443 | IKEv2: 500; UDP: 443, 80, 53, 123, 1194, 54783; TCP: 443, 587, 21, 22, 80, 123, 3306, 8080, 54783, 1194; Stealth: 443, 587, 21, 22, 80, 123, 3306, 8080, 54783, 8443; WStunnel: 443; WireGuard: 443, 80, 53, 123, 1194, 65142 | The port to connect to. | Note that these are typical allowed ports, but may vary. We recommend you stick with 443.  You must set ConnectionMode=Manual for this to take effect.
-ManualConnectionProtocol | WireGuard | WireGuard, UDP, TCP, Stealth, WStunnel | The protocol to connect with. | You must set ConnectionMode=Manual for this to take effect.
-PacketSizeMTU | -1 | 28 - 65535 | Sets the custom MTU packets.  Only affects UDP protocols. | You must set PacketSizeMode=Manual for this to take effect.
+MACAddressSpoofingInterface | No Interface | No Interface, <interface name> | The network interface name on which to spoof. | You must set MACAddressSpoofingEnabled for this to take effect. |
+ManualConnectionPort | 443 | IKEv2: 500; UDP: 443, 80, 53, 123, 1194, 54783; TCP: 443, 587, 21, 22, 80, 123, 3306, 8080, 54783, 1194; Stealth: 443, 587, 21, 22, 80, 123, 3306, 8080, 54783, 8443; WStunnel: 443; WireGuard: 443, 80, 53, 123, 1194, 65142 | The port to connect to. | Note that these are typical allowed ports, but may vary. We recommend you stick with 443.  You must set ConnectionMode=Manual for this to take effect. |
+ManualConnectionProtocol | WireGuard | WireGuard, UDP, TCP, Stealth, WStunnel | The protocol to connect with. | You must set ConnectionMode=Manual for this to take effect. |
+PacketSizeMTU | -1 | 28 - 65535 | Sets the custom MTU packets.  Only affects UDP protocols. | You must set PacketSizeMode=Manual for this to take effect. |
 PacketSizeMode | Auto | Auto, Manual | Set this to Manual to make PacketSizeMTU take effect. |
 ProxyAddress | | 0.0.0.0 - 255.255.255.255 | If you have a LAN proxy, set it here. | You must set ProxyMode=HTTP for this to take effect. |
 ProxyMode | None | None, HTTP | If set to `HTTP`, enables LAN proxy functionality. |
@@ -55,15 +55,15 @@ ProxyPassword | | | Your proxy password, if any |
 ProxyPort | 0 | 0 - 65535 | Your LAN proxy port. |
 ProxyUsername | | | Your LAN proxy username, if any. |
 ShareProxyGatewayEnabled | false | true, false | If `true`, enables a proxy server to share your connection. |
-ShareProxyGatewayMode | HTTP | HTTP, SOCKS | Sets the mode for the proxy. | You must set ShareProxyGatewayEnabled=true for this to take effect.
-ShareProxyGatewayPort | 0 | 0 - 65535 | Port for the proxy to start on. | A value of 0 means 'let Windscribe choose'.  You must set ShareProxyGatewayEnabled=true for this to take effect.
-ShareProxyGatewayWhileConnected | false | true, false | If `true`, the proxy is only enabled when VPN is connected, to ensure that all proxied traffic goes out via VPN. | You must set ShareProxyGatewayEnabled=true for this to take effect.
+ShareProxyGatewayMode | HTTP | HTTP, SOCKS | Sets the mode for the proxy. | You must set ShareProxyGatewayEnabled=true for this to take effect. |
+ShareProxyGatewayPort | 0 | 0 - 65535 | Port for the proxy to start on. | A value of 0 means 'let Windscribe choose'.  You must set ShareProxyGatewayEnabled=true for this to take effect. |
+ShareProxyGatewayWhileConnected | false | true, false | If `true`, the proxy is only enabled when VPN is connected, to ensure that all proxied traffic goes out via VPN. | You must set ShareProxyGatewayEnabled=true for this to take effect. |
 SplitDNS | false | true, false | If true, allows you to use a different DNS server for some domains. Specify the domains in SplitDNSHostnames. |
-SplitDNSHostnames | | (comma-separated list of domains) | See above. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect.
-SplitTunnelingApps | | (comma-separated list of paths) | Executables to split-tunnel. | You must have SplitTunnelingEnabled=true for this to take effect. 
+SplitDNSHostnames | | (comma-separated list of domains) | See above. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect. |
+SplitTunnelingApps | | (comma-separated list of paths) | Executables to split-tunnel. | You must have SplitTunnelingEnabled=true for this to take effect.  |
 SplitTunnelingEnabled | false | true, false | Enables split-tunneling.  Specify apps or IPs/domains with SplitTunnelingApps and SplitTunnelingRoutes |
 SplitTunnelingMode | Exclude | Exclude, Include | If exclusive, everything will be in the tunnel except apps/routes you specify.  If inclusive, everything will be outside the tunnel except apps/routes you specify. |
-SplitTunnelingRoutes | | (comma-separated list of IPs or hostnames) | Specify IPs and/or hostnames to split tunnel.  IPs may be in CIDR format. | You must set SplitTunnelingEnabled=true for this to take effect.
+SplitTunnelingRoutes | | (comma-separated list of IPs or hostnames) | Specify IPs and/or hostnames to split tunnel.  IPs may be in CIDR format. | You must set SplitTunnelingEnabled=true for this to take effect. |
 
 ## Networks
 
