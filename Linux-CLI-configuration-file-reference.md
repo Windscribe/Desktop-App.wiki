@@ -34,6 +34,7 @@ AllowLANTraffic | false | true, false | If `true`, allows traffic to RFC 1918 ne
 Autoconnect | false | true, false | If `true`, connects automatically when on a Secured network. |
 AutosecureNetworks | true | true, false | If `true`, when joining a new network, it is marked Secured by default. |
 CircumventCensorship | false | true, false | If `true`, attempts to bypass restrictions on hostile networks. |
+AmneziawgPreset | | Name of AmneziaWG preset to use | View an available list of presets (configurations) with the `amneziawg` command-line flag | You must set CircumventCensorship=true for this to take effect.
 ConnectedDNSMode | Auto | Auto, Custom | If 'Auto', use ROBERT for DNS after connecting VPN. If Custom, configure below. |
 ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is custom, this DNS server is used when connected to VPN. | You must set ConnectedDNSMode=Custom for this to take effect.
 ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect.
