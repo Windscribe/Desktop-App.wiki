@@ -31,16 +31,17 @@ This section contains network-specific settings.
 Name | Default | Allowed values | Description | Comments
 --- | --- | --- | --- | ---
 AllowLANTraffic | false | true, false | If `true`, allows traffic to RFC 1918 networks and link-local addresses while connected to VPN. |
+AmneziawgPreset | | Name of AmneziaWG preset to use | View an available list of presets (configurations) with the `amneziawg` command-line flag | You must set CircumventCensorship=true for this to take effect. |
 Autoconnect | false | true, false | If `true`, connects automatically when on a Secured network. |
 AutosecureNetworks | true | true, false | If `true`, when joining a new network, it is marked Secured by default. |
 CircumventCensorship | false | true, false | If `true`, attempts to bypass restrictions on hostile networks. |
-AmneziawgPreset | | Name of AmneziaWG preset to use | View an available list of presets (configurations) with the `amneziawg` command-line flag | You must set CircumventCensorship=true for this to take effect. |
 ConnectedDNSMode | Auto | Auto, Custom | If 'Auto', use ROBERT for DNS after connecting VPN. If Custom, configure below. |
 ConnectedDNSUpstream1 | | IP address or URL | If ConnectedDNSMode is custom, this DNS server is used when connected to VPN. | You must set ConnectedDNSMode=Custom for this to take effect. |
 ConnectedDNSUpstream2 | | IP address or URL | This DNS server is used for SplitDNS.  See SplitDNS. | You must set ConnectedDNSMode=Custom and SplitDNS=true for this to take effect. |
 ConnectionMode | Auto | Auto, Manual | If `Manual`, specify which protocol/port to use with ManualConnectionProtocol and ManualConnectionPort. |
 FirewallMode | Auto | Auto, Manual, Always On | If `Auto`, enabled when specified by FirewallWhen.  If `Manual`, you must turn it on and off yourself. |
 FirewallWhen | Before Connection | Before Connection, After Connection | Specifies when to turn the firewall on. |
+IpStackEgress | Auto | Auto, IPv4 Only | Specifies IP stack behaviour.  Auto allows IPv4/IPv6 egress as appropriate.  IPv4 only restricts to IPv4 only.  Version >= 2.23.5 only. |
 MACAddressSpoofingAddress | | aabbccddeeff or AA:BB:CC:DD:EE:FF | The MAC address to spoof to.  You must set MACAddressSpoofingEnabled=true and MACAddressSpoofingInterface to the desired interface. | You must set MACAddressSpoofingEnabled for this to take effect.  This will be overridden if MACAddressSpoofingAutoRotate is true. |
 MACAddressSpoofingAutoRotate | false | true, false | If `true`, changes the MAC address every time you connect to a network. | You must set MACAddressSpoofingEnabled for this to take effect. |
 MACAddressSpoofingEnabled | false | true, false | If `true`, spoofs the MAC address specified on MACAddressSpoofingInterface |
