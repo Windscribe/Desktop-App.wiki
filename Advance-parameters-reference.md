@@ -13,7 +13,7 @@ This parameter instructs the ping subsystem to log the ping results.
 
 `ws-log-pings`
 
-### OpenVPN DCO (kernel) driver support on Windows
+### OpenVPN DCO (kernel) driver support
 The DCO driver was made the default OpenVPN driver in v2.12.1.  The following param can be used to fallback to using the wintun driver:
 
 `ws-use-openvpn-tun-tap`
