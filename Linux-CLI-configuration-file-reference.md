@@ -22,7 +22,6 @@ APIResolutionAddress | | 0.0.0.0 - 255.255.255.255 | Alternate IP address to use
 APIResolutionMode | Auto | Auto, Manual | Set to manual for the above APIResolutionAddress to take effect. |
 DNSManager | Auto | Auto, Resolvconf, Systemd-resolved, NetworkManager | Sets the underlying DNS manager on your system. |
 DNSPolicy | Cloudflare | OS Default, Open DNS, Cloudflare, Google, ControlD | Sets the app internal DNS server |
-IgnoreSSLErrors | false | true, false | Sets whether to ignore certificate errors. |
 
 ## Connection
 
