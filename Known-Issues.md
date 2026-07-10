@@ -10,6 +10,10 @@ If this happens, find out the actual binary that is running when the application
 
 For security reasons, the pure CLI windscribe service runs as an user service.  This means, by default, if the user is not logged in, the windscribe service will also not start, and thus will not connect to VPN even if autoconnect is enabled.  If you want to start user services at boot and have them continue to run after the user logs out, you can enable user linger with `loginctl enable-linger` (or `loginctl enable-linger <user>`, as root).  Autoconnect also did not work correctly in this scenario before version 2.13.3, so makes sure you have a version later than this one.
 
+## Linux CLI unable to update between 2.22.6 and 2.23.4
+
+There was a bug in the updater for these versions in the Linux CLI and it will print "Invalid or missing sha256 hash" when trying to update.  Please install the latest release manually.
+
 ## There's an unrecognized DNS server when looking at browserleaks.com/dns
 
 If you have the "Unlock Streaming" feature enabled in your Windscribe account, we do some magic on the backend to make streaming work.  As a part of this, we may resolve addresses that you connect to, which leads sites like browserleaks.com/ipleak.net etc to detect it as a DNS server, even if you configured a custom one.
